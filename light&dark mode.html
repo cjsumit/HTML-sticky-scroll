@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Light and Dark mode</title>
+	<style type="text/css">
+		*{
+			transition: 0.2s;
+			box-sizing: border-box;
+		}
+		.container{
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			text-align: center;
+			transform: translate(-50%,-50%);
+		}
+		h1{
+			font-size: 40px;
+		}
+		p{
+			font-size: 20px;
+		}
+		.container select{
+			height: 45px;
+			width: 100px;
+			color: whitesmoke;
+			font-size: 25px;
+			border-radius: 14px;
+			outline: none;
+			background: #000;
+		}
+		body:has(option[value="dark"]:checked){
+			background: #000;
+			color: #fff;
+		}
+		select:has(option[value="dark"]:checked){
+			background: #fff;
+			color: #000;
+		}
+	</style>
+</head>
+<body>
+	<div class="main">
+		<div class="container">	
+			<h1>Heading 1</h1>
+			<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+			tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+			quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+			consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+			cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+			proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+	<select>
+		<option value = "light">Light</option>
+		<option value = "dark">Dark</option>
+	</select>
+		</div>
+	</div>
+
+</body>
+</html>
