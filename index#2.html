@@ -1,65 +1,69 @@
 <!DOCTYPE html>
 <html>
+
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Sumit</title>
-	<style type="text/css">
-		.wraper{
-			position: absolute;
-			top: 50%;
-			left: 50%;
-			transform: translate(-50%,-50%);
-			display: flex;
-			gap: 14px;
-			width: 300px;
-			overflow-x: scroll;
-			scroll-snap-type: x mandatory;  /* it will make the scoll into x direction and it will be mandatory */
-		}
-		.container{
-			scroll-snap-align: center; /* it will help the scroll snap type to stick on center like any magnet */
-			box-sizing: border-box;
-			padding: 20px 30px;
-			flex-shrink: 0; /* important topic */
-			width: 300px;
-			background-color: red;
-			border-radius: 14px;
-			text-align: center;
-		}
-	</style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sumit</title>
+    <style type="text/css">
+        .wraper {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            display: flex;
+            gap: 14px;
+            width: 300px;
+            overflow-x: scroll;
+            scroll-snap-type: x mandatory;
+            /* it will make the scoll into x direction and it will be mandatory */
+        }
+        
+        .container {
+            scroll-snap-align: center;
+            /* it will help the scroll snap type to stick on center like any magnet */
+            box-sizing: border-box;
+            padding: 20px 30px;
+            flex-shrink: 0;
+            /* important topic */
+            width: 300px;
+            background-color: red;
+            border-radius: 14px;
+            text-align: center;
+        }
+    </style>
 </head>
+
 <body>
-	<button onclick="x">Click me</button>
-	<div class="wraper">
-		<div class="container">
-			<h1>Heading 1</h1>
-			<p>Lorem ipsum dolor sit amet, consectetur adipisici/ng elit, sed do eiusmod
-			tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,.</p>
-		</div>
-		<div class="container">
-			<h1>Heading 2</h1>
-			<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-			tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,.</p>
-		</div>
-		<div class="container">
-			<h1>Heading 3</h1>
-			<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-			tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,.</p>
-		</div>
-		<div class="container">
-			<h1>Heading 4</h1>
-			<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-			tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,.</p>
-		</div>
-		<div class="container">
-			<h1>Heading 5</h1>
-			<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-			tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,.</p>
-		</div>
-	</div>
-	<script type="text/javascript">
-		let x = getElementsByTagName('Body')
-		x.style.backgroundColor="red"
-	</script>
+    <button onclick="x">Click me</button>
+    <div class="wraper">
+        <div class="container">
+            <h1>Heading 1</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisici/ng elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,.</p>
+        </div>
+        <div class="container">
+            <h1>Heading 2</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,.</p>
+        </div>
+        <div class="container">
+            <h1>Heading 3</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,.</p>
+        </div>
+        <div class="container">
+            <h1>Heading 4</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,.</p>
+        </div>
+        <div class="container">
+            <h1>Heading 5</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,.</p>
+        </div>
+    </div>
+    <script type="text/javascript">
+        let x = getElementsByTagName('Body')
+        x.style.backgroundColor = "red"
+    </script>
 </body>
+
 </html>
+
+<!-- This is HTML file -->
